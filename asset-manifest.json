@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/NeuralSBM/static/css/main.b9959141.css",
+    "main.js": "/NeuralSBM/static/js/main.da73c7d3.js",
+    "static/js/453.1407b060.chunk.js": "/NeuralSBM/static/js/453.1407b060.chunk.js",
+    "static/media/supplementary.pdf": "/NeuralSBM/static/media/supplementary.d423ec9ec74c6209744e.pdf",
+    "static/media/paper.pdf": "/NeuralSBM/static/media/paper.ab8e28e55125eab6ce88.pdf",
+    "static/media/bunny.png": "/NeuralSBM/static/media/bunny.18700b3d2cd71d51f761.png",
+    "static/media/Poster.png": "/NeuralSBM/static/media/Poster.2bd0f3e7eace60c3b464.png",
+    "static/media/airplane.png": "/NeuralSBM/static/media/airplane.04e21cb2813fa0386741.png",
+    "static/media/gyroid.png": "/NeuralSBM/static/media/gyroid.1450b6864fb1cb7c255b.png",
+    "static/media/method.png": "/NeuralSBM/static/media/method.d46f9638599381759a96.png",
+    "static/media/validation_2D.png": "/NeuralSBM/static/media/validation_2D.088e69b50fc823c25c15.png",
+    "index.html": "/NeuralSBM/index.html",
+    "main.b9959141.css.map": "/NeuralSBM/static/css/main.b9959141.css.map",
+    "main.da73c7d3.js.map": "/NeuralSBM/static/js/main.da73c7d3.js.map",
+    "453.1407b060.chunk.js.map": "/NeuralSBM/static/js/453.1407b060.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b9959141.css",
+    "static/js/main.da73c7d3.js"
+  ]
+}
